@@ -1,0 +1,80 @@
+/* Wrapper full background */
+.auth-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: url('../images/anhnen.png') no-repeat center/cover; /* thay ảnh nền */
+  position: relative;
+}
+
+/* Card chính */
+.auth-card {
+  display: flex;
+  width: 900px;             /* hộp vừa phải, không quá to */
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+}
+
+/* Left side (banner) */
+.auth-left {
+  flex: 1;
+  background: rgba(0,0,0,0.7);   /* overlay tối để chữ rõ */
+  color: #fff;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.auth-left h2 {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.auth-left p {
+  margin-top: 15px;
+  opacity: 0.85;
+}
+
+/* Social */
+.auth-left a {
+  color: #fff;
+  margin-right: 15px;
+  font-size: 1.2rem;
+}
+
+/* Right side (form) */
+.auth-right {
+  flex: 1;
+  background: rgba(255,255,255,0.9);  /* trắng mờ để nổi bật */
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.auth-right h3 {
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+/* Input icon */
+.auth-right .input-group-text {
+  background: #f8f9fa;
+}
+
+/* Button */
+.auth-btn {
+  background: linear-gradient(90deg, #ef4444, #dc2626);
+  border: none;
+  border-radius: 4px;
+  padding: 10px;
+  color: #fff;
+  font-weight: 600;
+}
+.auth-btn:hover {
+  opacity: 0.9;
+}
